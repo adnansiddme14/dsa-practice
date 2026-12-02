@@ -1,4 +1,4 @@
-# takeUforward TUF+ DSA Checklist (Topic-wise)
+# pattern wise DSA Checklist (Topic-wise)
 
 ---
 
